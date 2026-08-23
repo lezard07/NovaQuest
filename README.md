@@ -11,7 +11,7 @@
 * **Automatic Monitoring** — The bot continuously checks for new quests and updates.
 * **Simple Setup** — Everything is managed directly through Discord.
 
-## 🛠️ How It Works
+## How It Works
 
 ### 1. Add Your Token
 
