@@ -1,0 +1,2 @@
+# NovaQuest
+Discord quest bot
