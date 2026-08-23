@@ -20,7 +20,7 @@ Go to the dedicated **Token Setup** channel in the Nova Quest server.
 You will find an embed explaining how to add your token.
 
 > **Never share your Discord account token publicly.**
-> Keep sensitive credentials private and never commit them to GitHub.
+> Your token is securely stored in a dedicated file and is encrypted before being saved.
 
 ### 2. Nova Quest Handles Your Quests
 
@@ -41,18 +41,16 @@ Nova Quest provides notifications for new quests so you don't have to constantly
 Example:
 
 <p align="center">
-  <img src="https://i.postimg.cc/Xvz595Vp/image.png" width="500">
+  <img src="https://i.postimg.cc/J0PMBNL9/image.png" width="500">
 </p>
 
 ## DM Notifications
 
 Nova Quest can send you a private notification when your quest becomes available:
 
-```text
-Your Quest Is Ready!
-
-Your quest can now be claimed.
-```
+<p align="center">
+  <img src="https://i.postimg.cc/vBbJL43F/image.png" width="500">
+</p>
 
 ## Try Nova Quest
 
